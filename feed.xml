@@ -1,173 +1,219 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Armée de l’Air et de l’Espace — Actualités</title>
     <link>https://www.defense.gouv.fr/air/actualites</link>
     <description>Flux non officiel : titres, dates et résumés publics du ministère des Armées et des Anciens combattants.</description>
     <language>fr-FR</language>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 10:18:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:38:29 GMT</lastBuildDate>
     <atom:link href="https://rvbcocardes.github.io/airfr-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>« TARANIS » 2026 : l’escadron de transport « Médoc » face à la haute intensité</title>
       <link>https://www.defense.gouv.fr/air/actualites/taranis-2026-lescadron-transport-medoc-face-haute-intensite</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/taranis-2026-lescadron-transport-medoc-face-haute-intensite</guid>
-      <description>L’exercice majeur du transport aérien militaire « Taranis » 26 auquel a pris part l’escadron de transport (...</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/1.%20L%27%C3%A9quipage%20de%20l%27ET%2043%20M%C3%A9doc%20d%C3%A9montre%20sa%20r%C3%A9activit%C3%A9%20et%20sa%20souplesse%20d%27emploi_.jpg?itok=pdd7gC-l" alt="« TARANIS » 2026 : l’escadron de transport « Médoc » face à la haute intensité" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;L’exercice majeur du transport aérien militaire « Taranis » 26 auquel a pris part l’escadron de transport (...&lt;/p&gt;</description>
       <pubDate>Sat, 19 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/1.%20L%27%C3%A9quipage%20de%20l%27ET%2043%20M%C3%A9doc%20d%C3%A9montre%20sa%20r%C3%A9activit%C3%A9%20et%20sa%20souplesse%20d%27emploi_.jpg?itok=pdd7gC-l" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/1.%20L%27%C3%A9quipage%20de%20l%27ET%2043%20M%C3%A9doc%20d%C3%A9montre%20sa%20r%C3%A9activit%C3%A9%20et%20sa%20souplesse%20d%27emploi_.jpg?itok=pdd7gC-l" medium="image" />
     </item>
     <item>
       <title>70 ans d’esprit commando</title>
       <link>https://www.defense.gouv.fr/air/actualites/70-ans-desprit-commando</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/70-ans-desprit-commando</guid>
-      <description>Le 10 décembre 2026, la base aérienne 123 d’Orléans-Bricy a célébré les 70 ans des commandos parachutistes ...</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A123_211_F_001_013_bd.jpg?itok=85eAxjmC" alt="70 ans d’esprit commando" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 10 décembre 2026, la base aérienne 123 d’Orléans-Bricy a célébré les 70 ans des commandos parachutistes ...&lt;/p&gt;</description>
       <pubDate>Fri, 18 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A123_211_F_001_013_bd.jpg?itok=85eAxjmC" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A123_211_F_001_013_bd.jpg?itok=85eAxjmC" medium="image" />
     </item>
     <item>
       <title>Un troisième ALSR sur la base aérienne de Cognac</title>
       <link>https://www.defense.gouv.fr/air/actualites/troisieme-alsr-base-aerienne-cognac</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/troisieme-alsr-base-aerienne-cognac</guid>
-      <description>Le 18 décembre 2026, un troisième avion léger de surveillance et de reconnaissance (ALSR) VADOR a rejoint la base a...</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_101_D_002_031%281%29.jpg?itok=mgc01HId" alt="Un troisième ALSR sur la base aérienne de Cognac" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 18 décembre 2026, un troisième avion léger de surveillance et de reconnaissance (ALSR) VADOR a rejoint la base a...&lt;/p&gt;</description>
       <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_101_D_002_031%281%29.jpg?itok=mgc01HId" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_101_D_002_031%281%29.jpg?itok=mgc01HId" medium="image" />
     </item>
     <item>
       <title>Grand froid : l’A400M Atlas en instruction au Groenland</title>
       <link>https://www.defense.gouv.fr/air/actualites/grand-froid-la400m-atlas-instruction-au-groenland</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/grand-froid-la400m-atlas-instruction-au-groenland</guid>
-      <description>Du 16 au 20 décembre 2026, l’équipage d’un A400M Atlas est déployé sur la plateforme aérienne militaire de Kangerlussuaq, au Groenland, pour une mission d’instruction aux opérations par grand froid. En parallèle, deux missions de coopération sont conduites au profit de l’armée de l’air royale danoise.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_173_S_004_SELEC_031.jpg?itok=iTE3n_lY" alt="Grand froid : l’A400M Atlas en instruction au Groenland" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 16 au 20 décembre 2026, l’équipage d’un A400M Atlas est déployé sur la plateforme aérienne militaire de Kangerlussuaq, au Groenland, pour une mission d’instruction aux opérations par grand froid. En parallèle, deux missions de coopération sont conduites au profit de l’armée de l’air royale danoise.&lt;/p&gt;</description>
       <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_173_S_004_SELEC_031.jpg?itok=iTE3n_lY" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_173_S_004_SELEC_031.jpg?itok=iTE3n_lY" medium="image" />
     </item>
     <item>
       <title>MQ-9 Reaper : une nouvelle capacité expérimentée</title>
       <link>https://www.defense.gouv.fr/air/actualites/mq-9-reaper-nouvelle-capacite-experimentee</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/mq-9-reaper-nouvelle-capacite-experimentee</guid>
-      <description>Le vendredi 11 décembre 2026, le Centre d’expertise aérienne militaire (CEAM) a conduit une expérimentation sur la base aérienne 120 de Cazaux. L’objectif était d’évaluer la capacité du drone MQ-9 Reaper à être dérouté puis remis en œuvre sur un terrain ne disposant pas de Ground Control Station (GSC)1 pour piloter et superviser l’aéronef.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/1.%20Une%20nouvelle%20exp%C3%A9rimentation%20des%20capacit%C3%A9s%20du%20MQ9-Reaper%20a%20eu%20lieu%20sur%20le%20sol%20de%20Cazaux.jpg?itok=1PCbD97Z" alt="MQ-9 Reaper : une nouvelle capacité expérimentée" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le vendredi 11 décembre 2026, le Centre d’expertise aérienne militaire (CEAM) a conduit une expérimentation sur la base aérienne 120 de Cazaux. L’objectif était d’évaluer la capacité du drone MQ-9 Reaper à être dérouté puis remis en œuvre sur un terrain ne disposant pas de Ground Control Station (GSC)1 pour piloter et superviser l’aéronef.&lt;/p&gt;</description>
       <pubDate>Wed, 16 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/1.%20Une%20nouvelle%20exp%C3%A9rimentation%20des%20capacit%C3%A9s%20du%20MQ9-Reaper%20a%20eu%20lieu%20sur%20le%20sol%20de%20Cazaux.jpg?itok=1PCbD97Z" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/1.%20Une%20nouvelle%20exp%C3%A9rimentation%20des%20capacit%C3%A9s%20du%20MQ9-Reaper%20a%20eu%20lieu%20sur%20le%20sol%20de%20Cazaux.jpg?itok=1PCbD97Z" medium="image" />
     </item>
     <item>
       <title>Challenge du Bleuet de France : mobilisés pour la solidarité</title>
       <link>https://www.defense.gouv.fr/air/actualites/challenge-du-bleuet-france-mobilises-solidarite</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/challenge-du-bleuet-france-mobilises-solidarite</guid>
-      <description>Du 4 au 15 novembre 2026, le Bleuet de France a organisé un challenge national de collecte ouvert à toutes les unités des armées et de la Gendarmerie nationale. À cette occasion, huit bases aériennes et le 25e régiment du génie de l’air ont répondu à l’appel, aux côtés des autres forces armées, au profit des militaires blessés, des familles endeuillées et des pupilles de la Nation.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A125_191_W_001_004.jpg?itok=ACUOzuAt" alt="Challenge du Bleuet de France : mobilisés pour la solidarité" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 4 au 15 novembre 2026, le Bleuet de France a organisé un challenge national de collecte ouvert à toutes les unités des armées et de la Gendarmerie nationale. À cette occasion, huit bases aériennes et le 25e régiment du génie de l’air ont répondu à l’appel, aux côtés des autres forces armées, au profit des militaires blessés, des familles endeuillées et des pupilles de la Nation.&lt;/p&gt;</description>
       <pubDate>Wed, 16 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A125_191_W_001_004.jpg?itok=ACUOzuAt" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A125_191_W_001_004.jpg?itok=ACUOzuAt" medium="image" />
     </item>
     <item>
       <title>La FA 117 fait décoller les vocations aéronautiques à l'École militaire</title>
       <link>https://www.defense.gouv.fr/air/actualites/fa-117-fait-decoller-vocations-aeronautiques-lecole-militaire</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/fa-117-fait-decoller-vocations-aeronautiques-lecole-militaire</guid>
-      <description>Les 28 et 29 novembre 2026, la Formation administrative (FA) 117 de Paris, à travers sa cellule Brevet d’initiation aéronautique (BIA), s’est associée au Comité d’initiation régional aéronautique et spatial (CIRAS) de l’académie de Paris. Ensemble, ils ont investi l’École militaire pour un week-end placé sous le signe de la découverte aéronautique et spatiale.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/DSC_2494.jpg?itok=I-pyreZU" alt="La FA 117 fait décoller les vocations aéronautiques à l&amp;#x27;École militaire" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Les 28 et 29 novembre 2026, la Formation administrative (FA) 117 de Paris, à travers sa cellule Brevet d’initiation aéronautique (BIA), s’est associée au Comité d’initiation régional aéronautique et spatial (CIRAS) de l’académie de Paris. Ensemble, ils ont investi l’École militaire pour un week-end placé sous le signe de la découverte aéronautique et spatiale.&lt;/p&gt;</description>
       <pubDate>Tue, 15 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/DSC_2494.jpg?itok=I-pyreZU" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/DSC_2494.jpg?itok=I-pyreZU" medium="image" />
     </item>
     <item>
       <title>Job dating sur la base aérienne 107</title>
       <link>https://www.defense.gouv.fr/air/actualites/job-dating-base-aerienne-107</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/job-dating-base-aerienne-107</guid>
-      <description>Le 25 novembre 2026, la base aérienne 107 de Vélizy-Villacoublay a accueilli plus d’une centaine de jeunes à l’occasion de son job dating. Entre rencontres avec les Aviateurs, démonstrations et découverte des spécialités, cette journée a permis aux visiteurs de plonger au cœur de l’armée de l’Air et de l’Espace et, peut-être, d’imaginer leur avenir sous l’épervier.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A107_152_G_001_006.jpg?itok=6G4ElUuu" alt="Job dating sur la base aérienne 107" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 25 novembre 2026, la base aérienne 107 de Vélizy-Villacoublay a accueilli plus d’une centaine de jeunes à l’occasion de son job dating. Entre rencontres avec les Aviateurs, démonstrations et découverte des spécialités, cette journée a permis aux visiteurs de plonger au cœur de l’armée de l’Air et de l’Espace et, peut-être, d’imaginer leur avenir sous l’épervier.&lt;/p&gt;</description>
       <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A107_152_G_001_006.jpg?itok=6G4ElUuu" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A107_152_G_001_006.jpg?itok=6G4ElUuu" medium="image" />
     </item>
     <item>
       <title>MEROPE : l'évacuation médicale au cœur de la préparation opérationnelle</title>
       <link>https://www.defense.gouv.fr/air/actualites/merope-levacuation-medicale-au-coeur-preparation-operationnelle</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/merope-levacuation-medicale-au-coeur-preparation-operationnelle</guid>
-      <description>Début novembre 2026, une formation dédiée au module de réanimation pour les opérations (MEROPE) a été conduite sur la base aérienne 123 d’Orléans-Bricy. Cet entraînement participe au renforcement des capacités de l’armée de l’Air et de l’Espace en matière d’évacuation médicale, notamment dans des environnements tactiques dégradés. Une mission complexe qui mobilise conjointement les Aviateurs, les équipes médicales et les convoyeurs de l’air.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2025_ASAP_017_O_004_046.jpg?itok=1gQO-ZTC" alt="MEROPE : l&amp;#x27;évacuation médicale au cœur de la préparation opérationnelle" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Début novembre 2026, une formation dédiée au module de réanimation pour les opérations (MEROPE) a été conduite sur la base aérienne 123 d’Orléans-Bricy. Cet entraînement participe au renforcement des capacités de l’armée de l’Air et de l’Espace en matière d’évacuation médicale, notamment dans des environnements tactiques dégradés. Une mission complexe qui mobilise conjointement les Aviateurs, les équipes médicales et les convoyeurs de l’air.&lt;/p&gt;</description>
       <pubDate>Sun, 13 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2025_ASAP_017_O_004_046.jpg?itok=1gQO-ZTC" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2025_ASAP_017_O_004_046.jpg?itok=1gQO-ZTC" medium="image" />
     </item>
     <item>
       <title>Intelligence artificielle embarquée : premier vol expérimental d’un Mirage 2000D</title>
       <link>https://www.defense.gouv.fr/air/actualites/intelligence-artificielle-embarquee-premier-vol-experimental-dun-mirage-2000d</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/intelligence-artificielle-embarquee-premier-vol-experimental-dun-mirage-2000d</guid>
-      <description>Mardi 8 décembre, un Mirage 2000D de l’escadron de chasse et d’expérimentation 1/30 « Côte d’Argent » a réalisé le premier vol intégrant une intelligence artificielle (IA) embarquée. Une étape importante dans l’exploration des capacités offertes par l’IA au service du combat aérien de demain.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A30EME_185_M_001_010.jpg?itok=GjREV3Aa" alt="Intelligence artificielle embarquée : premier vol expérimental d’un Mirage 2000D" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Mardi 8 décembre, un Mirage 2000D de l’escadron de chasse et d’expérimentation 1/30 « Côte d’Argent » a réalisé le premier vol intégrant une intelligence artificielle (IA) embarquée. Une étape importante dans l’exploration des capacités offertes par l’IA au service du combat aérien de demain.&lt;/p&gt;</description>
       <pubDate>Thu, 10 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A30EME_185_M_001_010.jpg?itok=GjREV3Aa" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A30EME_185_M_001_010.jpg?itok=GjREV3Aa" medium="image" />
     </item>
     <item>
       <title>S’entraîner aux manœuvres anti-g à Saint-Dizier</title>
       <link>https://www.defense.gouv.fr/air/actualites/sentrainer-aux-manoeuvres-anti-g-saint-dizier</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/sentrainer-aux-manoeuvres-anti-g-saint-dizier</guid>
-      <description>Les 24 et 25 novembre 2026, l’équipe d’instruction aéromédicale de l’Institut de recherche biomédicale des armées (IRBA) a mis en place sur la base aérienne 113 de Saint-Dizier le premier « MAG Trainer ». Cet outil pédagogique innovant permettra aux équipages de la 4e escadre de chasse de s’entraîner aux manœuvres anti-g (MAG) pour mieux lutter contre les effets du facteur de charge en vol.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A113_123_P_001_001.jpg?itok=bfL752fk" alt="S’entraîner aux manœuvres anti-g à Saint-Dizier" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Les 24 et 25 novembre 2026, l’équipe d’instruction aéromédicale de l’Institut de recherche biomédicale des armées (IRBA) a mis en place sur la base aérienne 113 de Saint-Dizier le premier « MAG Trainer ». Cet outil pédagogique innovant permettra aux équipages de la 4e escadre de chasse de s’entraîner aux manœuvres anti-g (MAG) pour mieux lutter contre les effets du facteur de charge en vol.&lt;/p&gt;</description>
       <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A113_123_P_001_001.jpg?itok=bfL752fk" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A113_123_P_001_001.jpg?itok=bfL752fk" medium="image" />
     </item>
     <item>
       <title>« TARANIS » : le maintien en conditions opérationnelles de combat au service du Fennec</title>
       <link>https://www.defense.gouv.fr/air/actualites/taranis-maintien-conditions-operationnelles-combat-au-service-du-fennec</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/taranis-maintien-conditions-operationnelles-combat-au-service-du-fennec</guid>
-      <description>Organisé par la Brigade aérienne d'assaut de projection (BAAP) du 30 novembre au 10 décembre 2026, l'exercice « Taranis » 2026 a pour objectif de mettre à l'épreuve la rusticité, la capacité d'adaptation et la résilience des personnels de la brigade dans un contexte de haute intensité. Zoom sur l’importance du maintien en conditions opérationnelles (MCO) lors de l’exercice.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A105_124_Y_011_006.jpg?itok=rAYmbR_C" alt="« TARANIS » : le maintien en conditions opérationnelles de combat au service du Fennec" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Organisé par la Brigade aérienne d&amp;#x27;assaut de projection (BAAP) du 30 novembre au 10 décembre 2026, l&amp;#x27;exercice « Taranis » 2026 a pour objectif de mettre à l&amp;#x27;épreuve la rusticité, la capacité d&amp;#x27;adaptation et la résilience des personnels de la brigade dans un contexte de haute intensité. Zoom sur l’importance du maintien en conditions opérationnelles (MCO) lors de l’exercice.&lt;/p&gt;</description>
       <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A105_124_Y_011_006.jpg?itok=rAYmbR_C" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A105_124_Y_011_006.jpg?itok=rAYmbR_C" medium="image" />
     </item>
     <item>
       <title>Système GUEPE : « game changer » pour le renseignement électromagnétique</title>
       <link>https://www.defense.gouv.fr/air/actualites/systeme-guepe-game-changer-renseignement-electromagnetique</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/systeme-guepe-game-changer-renseignement-electromagnetique</guid>
-      <description>Lancé en 2015, le programme de rénovation à mi-vie (RMV) du Mirage 2000D vise à prolonger les capacités opérationnelles de l’appareil au-delà de 2030 et à l’adapter aux exigences des conflits contemporains. Parmi les innovations majeures de cette modernisation figure le système GUEPE, un dispositif innovant reposant sur l’intelligence artificielle et dédié au renseignement d’origine électromagnétique (ROEM) en temps réel.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2025_ASAP_168_D_002_054.jpg?itok=fr51voL9" alt="Système GUEPE : « game changer » pour le renseignement électromagnétique" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Lancé en 2015, le programme de rénovation à mi-vie (RMV) du Mirage 2000D vise à prolonger les capacités opérationnelles de l’appareil au-delà de 2030 et à l’adapter aux exigences des conflits contemporains. Parmi les innovations majeures de cette modernisation figure le système GUEPE, un dispositif innovant reposant sur l’intelligence artificielle et dédié au renseignement d’origine électromagnétique (ROEM) en temps réel.&lt;/p&gt;</description>
       <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2025_ASAP_168_D_002_054.jpg?itok=fr51voL9" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2025_ASAP_168_D_002_054.jpg?itok=fr51voL9" medium="image" />
     </item>
     <item>
       <title>« TARANIS » 26 : le coup d’envoi est lancé</title>
       <link>https://www.defense.gouv.fr/air/actualites/taranis-26-coup-denvoi-est-lance</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/taranis-26-coup-denvoi-est-lance</guid>
-      <description>Du 30 novembre au 10 décembre 2026, la Brigade aérienne d’assaut et de projection (BAAP) conduit la deuxième édition de « Taranis », son exercice majeur à la préparation opérationnelle. L’objectif est d’évaluer la capacité de ses unités à assurer leurs missions dans un environnement de conflit à haute intensité au profit des forces armées françaises et de leurs partenaires.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A123_196_C_001_008_copie.jpg?itok=aI0pOnRk" alt="« TARANIS » 26 : le coup d’envoi est lancé" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 30 novembre au 10 décembre 2026, la Brigade aérienne d’assaut et de projection (BAAP) conduit la deuxième édition de « Taranis », son exercice majeur à la préparation opérationnelle. L’objectif est d’évaluer la capacité de ses unités à assurer leurs missions dans un environnement de conflit à haute intensité au profit des forces armées françaises et de leurs partenaires.&lt;/p&gt;</description>
       <pubDate>Sun, 29 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A123_196_C_001_008_copie.jpg?itok=aI0pOnRk" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A123_196_C_001_008_copie.jpg?itok=aI0pOnRk" medium="image" />
     </item>
     <item>
       <title>Une délégation singapourienne en visite au sein de la base aérienne de Mont-de-Marsan</title>
       <link>https://www.defense.gouv.fr/air/actualites/delegation-singapourienne-visite-au-sein-base-aerienne-mont-marsan</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/delegation-singapourienne-visite-au-sein-base-aerienne-mont-marsan</guid>
-      <description>Le mardi 17 novembre, la base aérienne 118 « Colonel Rozanoff » de Mont-de-Marsan a accueilli une délégation du 150e escadron de la Republic of Singapore Air Force venue à la rencontre des Aviateurs du régiment de chasse 02.030 « Normandie-Niémen ».</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A30EME_173_P_001_016.jpg?itok=rnf9O-Ys" alt="Une délégation singapourienne en visite au sein de la base aérienne de Mont-de-Marsan" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le mardi 17 novembre, la base aérienne 118 « Colonel Rozanoff » de Mont-de-Marsan a accueilli une délégation du 150e escadron de la Republic of Singapore Air Force venue à la rencontre des Aviateurs du régiment de chasse 02.030 « Normandie-Niémen ».&lt;/p&gt;</description>
       <pubDate>Sat, 28 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A30EME_173_P_001_016.jpg?itok=rnf9O-Ys" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A30EME_173_P_001_016.jpg?itok=rnf9O-Ys" medium="image" />
     </item>
     <item>
       <title>Rotary Wing Mission Commander Course : un Caracal ravitaillé de nuit par un KC-130J</title>
       <link>https://www.defense.gouv.fr/air/actualites/rotary-wing-mission-commander-course-caracal-ravitaille-nuit-kc-130j</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/rotary-wing-mission-commander-course-caracal-ravitaille-nuit-kc-130j</guid>
-      <description>Le 16 novembre, aux abords de la base aérienne (BA) 115 d’Orange, un hélicoptère Caracal a réalisé un ravitaillement en vol de nuit à partir d’un KC-130J de l’escadron franco-allemand de la BA 105 d’Évreux. Cette séquence s’inscrit dans le cadre de l’exercice Rotary Wing Mission Commander Course (RWMCC) 2026, un exercice majeur de préparation opérationnelle de la composante hélicoptère de l’armée de l’Air et de l’Espace.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/CARACAL%20-%20KC130J%201.jpg?itok=pliKmPYS" alt="Rotary Wing Mission Commander Course : un Caracal ravitaillé de nuit par un KC-130J" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 16 novembre, aux abords de la base aérienne (BA) 115 d’Orange, un hélicoptère Caracal a réalisé un ravitaillement en vol de nuit à partir d’un KC-130J de l’escadron franco-allemand de la BA 105 d’Évreux. Cette séquence s’inscrit dans le cadre de l’exercice Rotary Wing Mission Commander Course (RWMCC) 2026, un exercice majeur de préparation opérationnelle de la composante hélicoptère de l’armée de l’Air et de l’Espace.&lt;/p&gt;</description>
       <pubDate>Tue, 24 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/CARACAL%20-%20KC130J%201.jpg?itok=pliKmPYS" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/CARACAL%20-%20KC130J%201.jpg?itok=pliKmPYS" medium="image" />
     </item>
     <item>
       <title>L’expérimentation au service de la sauvegarde des équipages</title>
       <link>https://www.defense.gouv.fr/air/actualites/lexperimentation-au-service-sauvegarde-equipages</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/lexperimentation-au-service-sauvegarde-equipages</guid>
-      <description>Le Centre d’expertise aérienne militaire (CEAM) Air Warfare Center a conduit une expérimentation ayant abouti à la validation d’un nouveau dispositif d’extraction de pilote, reposant sur une attelle de nouvelle génération associée à un système de levage par grue. Ce nouvel équipement permettra de sécuriser et de faciliter l’extraction mécanique d’un pilote de son aéronef et d’améliorer les procédures de sauvetage aéronautique.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A330_139_B_001_014.jpg?itok=qUcc-voo" alt="L’expérimentation au service de la sauvegarde des équipages" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le Centre d’expertise aérienne militaire (CEAM) Air Warfare Center a conduit une expérimentation ayant abouti à la validation d’un nouveau dispositif d’extraction de pilote, reposant sur une attelle de nouvelle génération associée à un système de levage par grue. Ce nouvel équipement permettra de sécuriser et de faciliter l’extraction mécanique d’un pilote de son aéronef et d’améliorer les procédures de sauvetage aéronautique.&lt;/p&gt;</description>
       <pubDate>Sun, 22 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A330_139_B_001_014.jpg?itok=qUcc-voo" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_A330_139_B_001_014.jpg?itok=qUcc-voo" medium="image" />
     </item>
     <item>
       <title>L’armée de l’Air et de l’Espace réceptionne son 27e A400M Atlas</title>
       <link>https://www.defense.gouv.fr/air/actualites/larmee-lair-lespace-receptionne-son-27e-a400m-atlas</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/larmee-lair-lespace-receptionne-son-27e-a400m-atlas</guid>
-      <description>Ce 18 novembre 2026, la base aérienne 123 d’Orléans Bricy a réceptionné son 27e A400M Atlas. Mis en œuvre par l’escadron de transport 4/61 « Béarn », ce nouvel appareil vient renforcer les capacités de transport et de projection de l’armée de l’Air et de l’Espace (AAE).</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/A400M.jpg?itok=-5d73akP" alt="L’armée de l’Air et de l’Espace réceptionne son 27e A400M Atlas" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Ce 18 novembre 2026, la base aérienne 123 d’Orléans Bricy a réceptionné son 27e A400M Atlas. Mis en œuvre par l’escadron de transport 4/61 « Béarn », ce nouvel appareil vient renforcer les capacités de transport et de projection de l’armée de l’Air et de l’Espace (AAE).&lt;/p&gt;</description>
       <pubDate>Sat, 21 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/A400M.jpg?itok=-5d73akP" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/A400M.jpg?itok=-5d73akP" medium="image" />
     </item>
     <item>
       <title>Le Rotary Wing Mission Commander Course 2026 à Orange</title>
       <link>https://www.defense.gouv.fr/air/actualites/rotary-wing-mission-commander-course-2026-orange-0</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/rotary-wing-mission-commander-course-2026-orange-0</guid>
-      <description>Du 2 au 20 novembre 2026, la base aérienne 115 d’Orange a accueilli le Rotary Wing Mission Commander Course. Après une première semaine consacrée à la simulation, les stagiaires sont ensuite passés à la mise en pratique en vol et ont mené des missions de jour puis de nuit. Les pilotes d’hélicoptères de l’armée de l’Air et de l’Espace se sont entraînés à planifier, à coordonner et à conduire des missions aériennes complexes pour obtenir la qualification ultime de chef de mission.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_152_Q_004_005.jpg?itok=vUNOPi7A" alt="Le Rotary Wing Mission Commander Course 2026 à Orange" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 2 au 20 novembre 2026, la base aérienne 115 d’Orange a accueilli le Rotary Wing Mission Commander Course. Après une première semaine consacrée à la simulation, les stagiaires sont ensuite passés à la mise en pratique en vol et ont mené des missions de jour puis de nuit. Les pilotes d’hélicoptères de l’armée de l’Air et de l’Espace se sont entraînés à planifier, à coordonner et à conduire des missions aériennes complexes pour obtenir la qualification ultime de chef de mission.&lt;/p&gt;</description>
       <pubDate>Fri, 20 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_152_Q_004_005.jpg?itok=vUNOPi7A" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/2026_ASAP_152_Q_004_005.jpg?itok=vUNOPi7A" medium="image" />
     </item>
     <item>
       <title>« EXCALIBUR » : un exercice inédit de coopération franco-suédoise autour de la dissuasion avancée</title>
       <link>https://www.defense.gouv.fr/air/actualites/excalibur-exercice-inedit-cooperation-franco-suedoise-autour-dissuasion-avancee</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/excalibur-exercice-inedit-cooperation-franco-suedoise-autour-dissuasion-avancee</guid>
-      <description>Du 16 au 18 novembre, l’armée de l’Air et de l’Espace et l’armée de l’air suédoise ont conduit conjointement l’exercice « Excalibur » dans le nord de la Suède. Ce premier entraînement de coopération stratégique de dissuasion avancée entre les deux nations marque une nouvelle étape dans leur partenariat militaire.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/EXCALIBUR%201.jpg?itok=_qaAGCTN" alt="« EXCALIBUR » : un exercice inédit de coopération franco-suédoise autour de la dissuasion avancée" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 16 au 18 novembre, l’armée de l’Air et de l’Espace et l’armée de l’air suédoise ont conduit conjointement l’exercice « Excalibur » dans le nord de la Suède. Ce premier entraînement de coopération stratégique de dissuasion avancée entre les deux nations marque une nouvelle étape dans leur partenariat militaire.&lt;/p&gt;</description>
       <pubDate>Fri, 20 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/EXCALIBUR%201.jpg?itok=_qaAGCTN" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/EXCALIBUR%201.jpg?itok=_qaAGCTN" medium="image" />
     </item>
     <item>
       <title>« MHANUU » 2026 : renforcer la coopération et l’interopérabilité dans le Pacifique</title>
       <link>https://www.defense.gouv.fr/air/actualites/mhanuu-2026-renforcer-cooperation-linteroperabilite-pacifique</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/mhanuu-2026-renforcer-cooperation-linteroperabilite-pacifique</guid>
-      <description>Du 2 au 6 novembre 2026, la base aérienne 186 « Lieutenant Paul Klein » de Nouméa-Tontouta a accueilli l’exercice « Mhanuu 2026 ». Organisé comme chaque année à l’approche de la saison cyclonique, cet entraînement vise à préparer la composante aérienne des Forces armées en Nouvelle-Calédonie (FANC) aux opérations d’assistance humanitaire et de secours d’urgence (HADR) dans la région indo-pacifique.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/PHOTO%201.jpg?itok=UH1F3yRn" alt="« MHANUU » 2026 : renforcer la coopération et l’interopérabilité dans le Pacifique" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 2 au 6 novembre 2026, la base aérienne 186 « Lieutenant Paul Klein » de Nouméa-Tontouta a accueilli l’exercice « Mhanuu 2026 ». Organisé comme chaque année à l’approche de la saison cyclonique, cet entraînement vise à préparer la composante aérienne des Forces armées en Nouvelle-Calédonie (FANC) aux opérations d’assistance humanitaire et de secours d’urgence (HADR) dans la région indo-pacifique.&lt;/p&gt;</description>
       <pubDate>Thu, 19 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/PHOTO%201.jpg?itok=UH1F3yRn" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/PHOTO%201.jpg?itok=UH1F3yRn" medium="image" />
     </item>
     <item>
       <title>Un Caracal engagé pour secourir l’équipage d’un cargo échoué dans les Landes</title>
       <link>https://www.defense.gouv.fr/air/actualites/caracal-engage-secourir-lequipage-dun-cargo-echoue-landes</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/caracal-engage-secourir-lequipage-dun-cargo-echoue-landes</guid>
-      <description>Dans la nuit du jeudi 19 au vendredi 20 novembre 2026, un hélicoptère Caracal de l’armée de l’Air et de l’Espace, appartenant à l’escadron d’hélicoptères 1/67 « Pyrénées » de la base aérienne 120 de Cazaux, a été engagé dans une opération de secours maritime à la suite de l’échouement du cargo maltais MIRO G, au large de Lit-et-Mixe, dans les Landes.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/Capture%20d%27%C3%A9cran%202026-11-20%20153105.png?itok=Wc5uFh7S" alt="Un Caracal engagé pour secourir l’équipage d’un cargo échoué dans les Landes" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Dans la nuit du jeudi 19 au vendredi 20 novembre 2026, un hélicoptère Caracal de l’armée de l’Air et de l’Espace, appartenant à l’escadron d’hélicoptères 1/67 « Pyrénées » de la base aérienne 120 de Cazaux, a été engagé dans une opération de secours maritime à la suite de l’échouement du cargo maltais MIRO G, au large de Lit-et-Mixe, dans les Landes.&lt;/p&gt;</description>
       <pubDate>Thu, 19 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/Capture%20d%27%C3%A9cran%202026-11-20%20153105.png?itok=Wc5uFh7S" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/Capture%20d%27%C3%A9cran%202026-11-20%20153105.png?itok=Wc5uFh7S" medium="image" />
     </item>
     <item>
       <title>À Dijon, réservistes et jeunes équipiers à l’honneur</title>
       <link>https://www.defense.gouv.fr/air/actualites/dijon-reservistes-jeunes-equipiers-lhonneur</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/dijon-reservistes-jeunes-equipiers-lhonneur</guid>
-      <description>Le 23 octobre, l’élément Air rattaché (EAR) 102 de Dijon a accueilli la cérémonie organisée par l’Antenne réserve Air Espace mettant à l’honneur les réservistes opérationnels ayant achevé leur stage de maintien en condition opérationnelle (MCO) et les équipiers de l’escadrille air jeunesse (EAJ) de la saison 2026-2027. Présidée par le colonel Guillaume Guyot, commandant la base aérienne 116 de Luxeuil-Saint-Sauveur, cette cérémonie a marqué une étape importante dans leurs parcours respectifs.</description>
+      <description>&lt;p&gt;&lt;img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/L%27insigne%20couleur%20or%20annonce%20l%27entr%C3%A9e%20de%20cet%20%C3%A9quipier%20en%203%C3%A8me%20ann%C3%A9e%20des%20EAJ.jpg?itok=vyP3Plr3" alt="À Dijon, réservistes et jeunes équipiers à l’honneur" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 23 octobre, l’élément Air rattaché (EAR) 102 de Dijon a accueilli la cérémonie organisée par l’Antenne réserve Air Espace mettant à l’honneur les réservistes opérationnels ayant achevé leur stage de maintien en condition opérationnelle (MCO) et les équipiers de l’escadrille air jeunesse (EAJ) de la saison 2026-2027. Présidée par le colonel Guillaume Guyot, commandant la base aérienne 116 de Luxeuil-Saint-Sauveur, cette cérémonie a marqué une étape importante dans leurs parcours respectifs.&lt;/p&gt;</description>
       <pubDate>Wed, 18 Nov 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/L%27insigne%20couleur%20or%20annonce%20l%27entr%C3%A9e%20de%20cet%20%C3%A9quipier%20en%203%C3%A8me%20ann%C3%A9e%20des%20EAJ.jpg?itok=vyP3Plr3" />
+      <media:content url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/air/L%27insigne%20couleur%20or%20annonce%20l%27entr%C3%A9e%20de%20cet%20%C3%A9quipier%20en%203%C3%A8me%20ann%C3%A9e%20des%20EAJ.jpg?itok=vyP3Plr3" medium="image" />
     </item>
   </channel>
 </rss>
