@@ -6,7 +6,7 @@
     <description>Flux non officiel : titres, dates et résumés publics du ministère des Armées et des Anciens combattants.</description>
     <language>fr-FR</language>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 11:15:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:16:34 GMT</lastBuildDate>
     <atom:link href="https://rvbcocardes.github.io/airfr-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>« TARANIS » 2026 : l’escadron de transport « Médoc » face à la haute intensité</title>
@@ -124,6 +124,42 @@
       <pubDate>Tue, 08 Dec 2026 23:00:00 GMT</pubDate>
       <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/1ff494b75fc766414eb0d6afb921af7c8127f664c0d1ce6278232b33d6636a74.jpg" />
       <media:content url="https://rvbcocardes.github.io/airfr-rss/images/1ff494b75fc766414eb0d6afb921af7c8127f664c0d1ce6278232b33d6636a74.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La très haute altitude, un nouvel enjeu pour la défense aérienne</title>
+      <link>https://www.defense.gouv.fr/air/actualites/tres-haute-altitude-nouvel-enjeu-defense-aerienne</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/tres-haute-altitude-nouvel-enjeu-defense-aerienne</guid>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/69fcd787176028ec5f6085d049dac7ac3355f9872b2ae98dfe348b5395e996fc.jpg" alt="La très haute altitude, un nouvel enjeu pour la défense aérienne" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Chargé de surveiller en permanence l’espace aérien national et de coordonner la réponse en cas de menace aérienne, le Commandement de la défense aérienne et des opérations aériennes (CDAOA) doit désormais prendre en compte des objets qui évoluent bien au-dessus des altitudes du trafic habituel. Le 25 novembre 2026, sur la base aérienne 942 de Lyon-Mont Verdun, son chef d’état-major, le général de division aérienne Alexis Rougier, a présenté les enjeux de la très haute altitude (THA).&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/69fcd787176028ec5f6085d049dac7ac3355f9872b2ae98dfe348b5395e996fc.jpg" />
+      <media:content url="https://rvbcocardes.github.io/airfr-rss/images/69fcd787176028ec5f6085d049dac7ac3355f9872b2ae98dfe348b5395e996fc.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sophie Adenot à cœur ouvert</title>
+      <link>https://www.defense.gouv.fr/air/actualites/sophie-adenot-coeur-ouvert</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/sophie-adenot-coeur-ouvert</guid>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/b3ce21a9e38632c36c5ed6476e54db6a8fff6d2edc5799460cbddc9e50fb92a2.jpg" alt="Sophie Adenot à cœur ouvert" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Invitée d’honneur à l’École militaire le 7 septembre 2026, le colonel Sophie Adenot est venue partager auprès des Aviateurs son épopée dans l’espace à bord de la Station spatiale internationale (ISS). Confidences.&lt;/p&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/b3ce21a9e38632c36c5ed6476e54db6a8fff6d2edc5799460cbddc9e50fb92a2.jpg" />
+      <media:content url="https://rvbcocardes.github.io/airfr-rss/images/b3ce21a9e38632c36c5ed6476e54db6a8fff6d2edc5799460cbddc9e50fb92a2.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Premier vol du Reaper français dans le ciel djiboutien</title>
+      <link>https://www.defense.gouv.fr/air/actualites/premier-vol-du-reaper-francais-ciel-djiboutien</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/premier-vol-du-reaper-francais-ciel-djiboutien</guid>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/e12e3f288cf98e21be302abaa84b13e609dda2e30db284cba43d2bc3f77f24e2.jpg" alt="Premier vol du Reaper français dans le ciel djiboutien" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 9 novembre, les Forces françaises stationnées à Djibouti (FFDj) ont réalisé le premier vol du drone MQ-9 Reaper dans le ciel djiboutien. L’arrivée de cet aéronef de surveillance marque une étape supplémentaire dans le renforcement des capacités de renseignement françaises dans la région. Elle s’inscrit dans une démarche d’anticipation des risques sécuritaires et de contribution à la stabilité régionale.&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/e12e3f288cf98e21be302abaa84b13e609dda2e30db284cba43d2bc3f77f24e2.jpg" />
+      <media:content url="https://rvbcocardes.github.io/airfr-rss/images/e12e3f288cf98e21be302abaa84b13e609dda2e30db284cba43d2bc3f77f24e2.jpg" medium="image" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Calibration militaire : une mission de coopération sur la base aérienne de Los Llanos</title>
+      <link>https://www.defense.gouv.fr/air/actualites/calibration-militaire-mission-cooperation-base-aerienne-los-llanos</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/calibration-militaire-mission-cooperation-base-aerienne-los-llanos</guid>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/09cbae71ff77238d1d9d38b68277462ddfcf86e7318ea49a1bdd08600437509b.jpg" alt="Calibration militaire : une mission de coopération sur la base aérienne de Los Llanos" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 14 novembre 2026, une équipe de calibration militaire du Commandement de la défense aérienne et des opérations aériennes (CDAOA) est intervenue sur la base aérienne de Los Llanos, à Albacete. À la demande de l’armée de l’air et de l’espace espagnole (l’Ejército del Aire y del Espacio), elle y a contrôlé une balise de radionavigation en amont d’un stage de formation des chefs de mission.&lt;/p&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/09cbae71ff77238d1d9d38b68277462ddfcf86e7318ea49a1bdd08600437509b.jpg" />
+      <media:content url="https://rvbcocardes.github.io/airfr-rss/images/09cbae71ff77238d1d9d38b68277462ddfcf86e7318ea49a1bdd08600437509b.jpg" medium="image" type="image/jpeg" />
     </item>
     <item>
       <title>« TARANIS » 26 : le coup d’envoi est lancé</title>
