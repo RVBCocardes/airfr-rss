@@ -2,6 +2,7 @@
 import argparse
 from datetime import datetime, timezone
 from email.utils import format_datetime, parsedate_to_datetime
+from html import escape as escape_html
 from pathlib import Path
 import re
 import unicodedata
@@ -14,10 +15,52 @@ SOURCE = "https://www.defense.gouv.fr/air/actualites"
 SELECTOR = '#main-content h3 a[href^="/air/actualites/"]'
 ATOM = "http://www.w3.org/2005/Atom"
 ET.register_namespace("atom", ATOM)
+MEDIA = "http://search.yahoo.com/mrss/"
+ET.register_namespace("media", MEDIA)
 MONTHS = "janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre".split()
 LIMIT = 100
+
 def class_match(name):
     return f"contains(concat(' ', normalize-space(@class), ' '), ' {name} ')"
+
+def valid_image_url(value):
+    """Adresse publique de fichier image du site, sans perte du paramètre Drupal."""
+    if not value:
+        return ""
+    try:
+        parts = urlsplit(urljoin(SOURCE, value.strip()))
+    except ValueError:
+        return ""
+    if (parts.scheme, parts.netloc) != ("https", "www.defense.gouv.fr"):
+        return ""
+    if not parts.path.startswith("/sites/default/files/"):
+        return ""
+    if not parts.path.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif")):
+        return ""
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, parts.query, ""))
+
+def extract_image(link):
+    """Image de la carte entière : elle est située hors de fr-card__content."""
+    cards = link.xpath(f"ancestor::*[{class_match('fr-card')}][1]")
+    if not cards:
+        return ""
+    card = cards[0]
+    # Préférer la vignette déjà dimensionnée par le site (pas de requête supplémentaire).
+    for image in card.xpath(f".//img[{class_match('fr-responsive-img')}] | .//picture/img"):
+        for attr in ("data-src", "src"):
+            url = valid_image_url(image.get(attr))
+            if url:
+                return url
+    # Si la vignette est absente, accepter le vrai srcset public du picture.
+    for source in card.xpath(".//picture/source[@srcset or @data-srcset]"):
+        srcset = source.get("data-srcset") or source.get("srcset") or ""
+        for candidate in srcset.split(","):
+            tokens = candidate.split()
+            if tokens:
+                url = valid_image_url(tokens[0])
+                if url:
+                    return url
+    return ""
 
 def extract_listing(markup):
     tree = html.fromstring(markup)
@@ -34,7 +77,7 @@ def extract_listing(markup):
             raise ValueError(f"Date absente : {link.get('href')}")
         rows.append({"title": link.text_content(), "link": link.get("href"),
                      "description": descriptions[0].text_content() if descriptions else "",
-                     "date": dates[0].text_content()})
+                     "date": dates[0].text_content(), "image": extract_image(link)})
     if not rows:
         raise ValueError("Aucune actualité Air détectée.")
     return rows
@@ -69,7 +112,10 @@ def extract_rows(rows):
         link = canonical(row["link"])
         item = {"title": title, "link": link, "guid": link,
                 "description": " ".join(row["description"].split()),
-                "pubDate": publication_date(row["date"])}
+                "pubDate": publication_date(row["date"]),
+                "image": valid_image_url(row.get("image"))}
+        if not item["image"] and link in result:
+            item["image"] = result[link]["image"]
         result[link] = item
     return list(result.values())
 
@@ -94,7 +140,8 @@ def fetch_rows(pages=2):
                     raise RuntimeError(f"URL finale inattendue : {page.url}. Collecte arrêtée.")
                 result = extract_listing(page.content())
                 extract_rows(result)  # Valider chaque page avant de continuer.
-                print(f"Page {index + 1} : {len(result)} liens valides", flush=True)
+                photos = sum(bool(row.get("image")) for row in result)
+                print(f"Page {index + 1} : {len(result)} liens valides, {photos} photos", flush=True)
                 rows.extend(result)
                 if index + 1 < pages:
                     sleep(2)
@@ -106,13 +153,28 @@ def existing(path):
     if not path.exists():
         return []
     root = ET.parse(path).getroot()
-    return [{field: item.findtext(field, default="") for field in
-             ("title", "link", "guid", "description", "pubDate")}
-            for item in root.findall("./channel/item")]
+    records = []
+    for item in root.findall("./channel/item"):
+        record = {field: item.findtext(field, default="") for field in
+                  ("title", "link", "guid", "description", "pubDate")}
+        thumb = item.find(f"{{{MEDIA}}}thumbnail")
+        record["image"] = valid_image_url(thumb.get("url")) if thumb is not None else ""
+        if record["image"]:
+            # Relire uniquement le résumé, afin de ne pas réinsérer la photo à chaque passage.
+            fragment = html.fragment_fromstring(record["description"], create_parent="div")
+            summary = fragment.xpath('.//p[@class="rss-summary"]')
+            if summary:
+                record["description"] = summary[0].text_content()
+        records.append(record)
+    return records
 
 def merge(previous, current):
     by_guid = {item["guid"]: item for item in previous}
-    by_guid.update({item["guid"]: item for item in current})
+    for incoming in current:
+        item = dict(incoming)
+        if not item.get("image") and item["guid"] in by_guid:
+            item["image"] = by_guid[item["guid"]].get("image", "")
+        by_guid[item["guid"]] = item
     return sorted(by_guid.values(), key=lambda item: (parsedate_to_datetime(item["pubDate"]), item["guid"]), reverse=True)[:LIMIT]
 
 def make_rss(items, feed_url):
@@ -133,7 +195,17 @@ def make_rss(items, feed_url):
         item = ET.SubElement(channel, "item")
         for field in ("title", "link", "guid", "description", "pubDate"):
             attrs = {"isPermaLink": "true"} if field == "guid" else {}
-            ET.SubElement(item, field, attrs).text = record[field]
+            value = record[field]
+            if field == "description" and record.get("image"):
+                src = escape_html(record["image"], quote=True)
+                alt = escape_html(record["title"], quote=True)
+                description = escape_html(value)
+                value = (f'<p><img src="{src}" alt="{alt}" style="max-width:100%;height:auto;" /></p>'
+                         f'<p class="rss-summary">{description}</p>')
+            ET.SubElement(item, field, attrs).text = value
+        if record.get("image"):
+            ET.SubElement(item, f"{{{MEDIA}}}thumbnail", {"url": record["image"]})
+            ET.SubElement(item, f"{{{MEDIA}}}content", {"url": record["image"], "medium": "image"})
     ET.indent(rss, space="  ")
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
 
@@ -165,7 +237,9 @@ def main():
     args = parser.parse_args()
     rows = fetch_rows(args.pages)
     changed = update(args.output, rows, args.feed_url)
-    print(f"{len(extract_rows(rows))} articles distincts détectés ; {len(existing(args.output))} dans le RSS ; {'RSS mis à jour' if changed else 'RSS inchangé'}.")
+    records = existing(args.output)
+    photos = sum(bool(record.get("image")) for record in records)
+    print(f"{len(extract_rows(rows))} articles distincts détectés ; {len(records)} dans le RSS, dont {photos} avec photo ; {'RSS mis à jour' if changed else 'RSS inchangé'}.")
 
 if __name__ == "__main__":
     main()
