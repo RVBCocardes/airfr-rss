@@ -6,8 +6,17 @@
     <description>Flux non officiel : titres, dates et résumés publics du ministère des Armées et des Anciens combattants.</description>
     <language>fr-FR</language>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 20:16:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:04:25 GMT</lastBuildDate>
     <atom:link href="https://rvbcocardes.github.io/airfr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Journée mondiale de la méditation : l’ORFA à l’honneur</title>
+      <link>https://www.defense.gouv.fr/air/actualites/journee-mondiale-meditation-lorfa-lhonneur</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/journee-mondiale-meditation-lorfa-lhonneur</guid>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/3aefb321fee428c4127b5b5888ccf95a0dd0acbbebc3fee18a474f8c7e57f7a7.jpg" alt="Journée mondiale de la méditation : l’ORFA à l’honneur" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Alors que les fêtes de fin d’année approchent à grand pas, le 21 décembre témoigne de l’importance (encore ...&lt;/p&gt;</description>
+      <pubDate>Sun, 20 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/3aefb321fee428c4127b5b5888ccf95a0dd0acbbebc3fee18a474f8c7e57f7a7.jpg" />
+      <media:content url="https://rvbcocardes.github.io/airfr-rss/images/3aefb321fee428c4127b5b5888ccf95a0dd0acbbebc3fee18a474f8c7e57f7a7.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>« TARANIS » 2026 : l’escadron de transport « Médoc » face à la haute intensité</title>
       <link>https://www.defense.gouv.fr/air/actualites/taranis-2026-lescadron-transport-medoc-face-haute-intensite</link>
@@ -30,7 +39,7 @@
       <title>Un troisième ALSR sur la base aérienne de Cognac</title>
       <link>https://www.defense.gouv.fr/air/actualites/troisieme-alsr-base-aerienne-cognac</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/troisieme-alsr-base-aerienne-cognac</guid>
-      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/45b282c7224e8e262cd167a66cfc8ba6abef96e71b9f231dc316238c90feb673.jpg" alt="Un troisième ALSR sur la base aérienne de Cognac" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 18 décembre 2026, un troisième avion léger de surveillance et de reconnaissance (ALSR) VADOR a rejoint la base a...&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/45b282c7224e8e262cd167a66cfc8ba6abef96e71b9f231dc316238c90feb673.jpg" alt="Un troisième ALSR sur la base aérienne de Cognac" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 18 décembre 2026, un troisième avion léger de surveillance et de reconnaissance (ALSR) VADOR a rejoint la base aérienne 709 de Cognac. Cet appareil vient compléter les deux premiers exemplaires, livrés en 2020 à l’armée de l’Air et de l’Espace.&lt;/p&gt;</description>
       <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
       <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/45b282c7224e8e262cd167a66cfc8ba6abef96e71b9f231dc316238c90feb673.jpg" />
       <media:content url="https://rvbcocardes.github.io/airfr-rss/images/45b282c7224e8e262cd167a66cfc8ba6abef96e71b9f231dc316238c90feb673.jpg" medium="image" type="image/jpeg" />
