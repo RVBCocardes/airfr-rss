@@ -6,8 +6,17 @@
     <description>Flux non officiel : titres, dates et résumés publics du ministère des Armées et des Anciens combattants.</description>
     <language>fr-FR</language>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 16:04:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:15:35 GMT</lastBuildDate>
     <atom:link href="https://rvbcocardes.github.io/airfr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Il y a 60 ans, le Mirage F1 prenait son envol</title>
+      <link>https://www.defense.gouv.fr/air/actualites/il-y-60-ans-mirage-f1-prenait-son-envol</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/il-y-60-ans-mirage-f1-prenait-son-envol</guid>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/07c4bf7a9a47e2f7f06802fee3b768363f294e323125339551e3c42a5d6b9acd.jpg" alt="Il y a 60 ans, le Mirage F1 prenait son envol" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 23 décembre 1966, le Mirage F1 effectuait son premier vol à Melun-Villaroche. Le début d’une longue épop...&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/07c4bf7a9a47e2f7f06802fee3b768363f294e323125339551e3c42a5d6b9acd.jpg" />
+      <media:content url="https://rvbcocardes.github.io/airfr-rss/images/07c4bf7a9a47e2f7f06802fee3b768363f294e323125339551e3c42a5d6b9acd.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Journée mondiale de la méditation : l’ORFA à l’honneur</title>
       <link>https://www.defense.gouv.fr/air/actualites/journee-mondiale-meditation-lorfa-lhonneur</link>
@@ -30,7 +39,7 @@
       <title>70 ans d’esprit commando</title>
       <link>https://www.defense.gouv.fr/air/actualites/70-ans-desprit-commando</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/70-ans-desprit-commando</guid>
-      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/2b823bd3566e25a097b19f36e757b31712926960e9b9d1d88333b159ef57e9b9.jpg" alt="70 ans d’esprit commando" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 10 décembre 2026, la base aérienne 123 d’Orléans-Bricy a célébré les 70 ans des commandos parachutistes ...&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/2b823bd3566e25a097b19f36e757b31712926960e9b9d1d88333b159ef57e9b9.jpg" alt="70 ans d’esprit commando" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 10 décembre 2026, la base aérienne 123 d’Orléans-Bricy a célébré les 70 ans des commandos parachutistes de l&amp;#x27;air. Sept décennies au cours desquelles ces unités spéciales de l&amp;#x27;armée de l&amp;#x27;Air et de l&amp;#x27;Espace ont profondément évolué sans jamais dévier de leur vocation : agir au plus près des enjeux opérationnels sur tous les théâtres d&amp;#x27;engagement.&lt;/p&gt;</description>
       <pubDate>Fri, 18 Dec 2026 23:00:00 GMT</pubDate>
       <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/2b823bd3566e25a097b19f36e757b31712926960e9b9d1d88333b159ef57e9b9.jpg" />
       <media:content url="https://rvbcocardes.github.io/airfr-rss/images/2b823bd3566e25a097b19f36e757b31712926960e9b9d1d88333b159ef57e9b9.jpg" medium="image" type="image/jpeg" />
