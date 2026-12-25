@@ -6,8 +6,17 @@
     <description>Flux non officiel : titres, dates et résumés publics du ministère des Armées et des Anciens combattants.</description>
     <language>fr-FR</language>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 14:15:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:26:45 GMT</lastBuildDate>
     <atom:link href="https://rvbcocardes.github.io/airfr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Les Aviateurs mobilisés pendant les fêtes</title>
+      <link>https://www.defense.gouv.fr/air/actualites/aviateurs-mobilises-fetes</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/aviateurs-mobilises-fetes</guid>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/19f10305299991d89d8683f4c85d28e059e813dbe5c6dccd26c461c22204f4b3.jpg" alt="Les Aviateurs mobilisés pendant les fêtes" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Alors que les fêtes de fin d’année riment pour beaucoup avec repas festifs et retrouvailles, plus d’un mill...&lt;/p&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 23:00:00 GMT</pubDate>
+      <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/19f10305299991d89d8683f4c85d28e059e813dbe5c6dccd26c461c22204f4b3.jpg" />
+      <media:content url="https://rvbcocardes.github.io/airfr-rss/images/19f10305299991d89d8683f4c85d28e059e813dbe5c6dccd26c461c22204f4b3.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Il y a 60 ans, le Mirage F1 prenait son envol</title>
       <link>https://www.defense.gouv.fr/air/actualites/il-y-60-ans-mirage-f1-prenait-son-envol</link>
@@ -30,7 +39,7 @@
       <title>« TARANIS » 2026 : l’escadron de transport « Médoc » face à la haute intensité</title>
       <link>https://www.defense.gouv.fr/air/actualites/taranis-2026-lescadron-transport-medoc-face-haute-intensite</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/air/actualites/taranis-2026-lescadron-transport-medoc-face-haute-intensite</guid>
-      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/2a12301286dea99a5e00768a725ddeb31b915b9241629001e281c0c32258a637.jpg" alt="« TARANIS » 2026 : l’escadron de transport « Médoc » face à la haute intensité" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;L’exercice majeur du transport aérien militaire « Taranis » 26 auquel a pris part l’escadron de transport (...&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/airfr-rss/images/2a12301286dea99a5e00768a725ddeb31b915b9241629001e281c0c32258a637.jpg" alt="« TARANIS » 2026 : l’escadron de transport « Médoc » face à la haute intensité" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;L’exercice majeur du transport aérien militaire « Taranis » 26 auquel a pris part l’escadron de transport (ET) 43 « Médoc » de la base aérienne (BA) 106 de Bordeaux-Mérignac a contribué à la préparation opérationnelle de l’armée de l’Air et de l’Espace en mobilisant l’ensemble des composantes aériennes de la Brigade aérienne d’assaut et de projection.&lt;/p&gt;</description>
       <pubDate>Sat, 19 Dec 2026 23:00:00 GMT</pubDate>
       <media:thumbnail url="https://rvbcocardes.github.io/airfr-rss/images/2a12301286dea99a5e00768a725ddeb31b915b9241629001e281c0c32258a637.jpg" />
       <media:content url="https://rvbcocardes.github.io/airfr-rss/images/2a12301286dea99a5e00768a725ddeb31b915b9241629001e281c0c32258a637.jpg" medium="image" type="image/jpeg" />
